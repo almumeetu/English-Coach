@@ -1,0 +1,280 @@
+{
+  "profile": {
+    "name": "Mumeet",
+    "nativeLanguage": "bangla",
+    "accent": "british",
+    "level": "intermediate",
+    "goal": "I want to speak English fluently with foreign clients and pass technical job interviews.",
+    "stats": {
+      "xp": 280,
+      "coins": 45,
+      "level": 2,
+      "streak": 3,
+      "speakingMinutes": 18,
+      "wordsLearnedCount": 14,
+      "pronunciationScore": 78,
+      "grammarScore": 82,
+      "confidenceScore": 65,
+      "completedChallenges": []
+    },
+    "memory": {
+      "weakWords": [
+        "comprehend",
+        "specifically",
+        "scheduling",
+        "pronunciation",
+        "alternative"
+      ],
+      "repeatedMistakes": [
+        {
+          "mistake": "I no understand",
+          "correction": "I don't understand",
+          "count": 3
+        },
+        {
+          "mistake": "He go to market",
+          "correction": "He goes to the market",
+          "count": 2
+        }
+      ],
+      "accentIssues": [
+        "r-dropping",
+        "short vowel confusion",
+        "intonation flat"
+      ],
+      "preferredTopics": [
+        "technology",
+        "client-meeting",
+        "freelancing"
+      ]
+    },
+    "reminder": {
+      "enabled": true,
+      "time": "20:00",
+      "topic": "challenge"
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "word": "Bite the bullet",
+      "type": "idiom",
+      "accent": "american",
+      "pronunciation": "/baɪt ðə ˈbʊlɪt/",
+      "meaningBangla": "কষ্টকর কোনো পরিস্থিতি সাহসের সাথে মেনে নেয়া",
+      "meaningEnglish": "To face a difficult situation with courage and face it bravely.",
+      "example": "I decided to bite the bullet and ask my client for a deadline extension.",
+      "memoryTrick": "Imagine biting a hard bullet to stop yourself from crying out in pain while doing something tough.",
+      "synonyms": [
+        "face the music",
+        "brace oneself"
+      ],
+      "antonyms": [
+        "avoid",
+        "shirk"
+      ]
+    },
+    {
+      "id": "v2",
+      "word": "Fancy",
+      "type": "vocabulary",
+      "accent": "british",
+      "pronunciation": "/ˈfænsi/",
+      "meaningBangla": "কোনো কিছু পছন্দ করা বা করার ইচ্ছা প্রকাশ করা",
+      "meaningEnglish": "To want to have or do something (highly common in British English).",
+      "example": "Do you fancy a cuppa tea before we start the presentation?",
+      "memoryTrick": "If you fancy a dress, you want to wear it. In the UK, fancy = want!",
+      "synonyms": [
+        "desire",
+        "like",
+        "crave"
+      ],
+      "antonyms": [
+        "dislike",
+        "hate"
+      ]
+    },
+    {
+      "id": "v3",
+      "word": "Break a leg",
+      "type": "idiom",
+      "accent": "american",
+      "pronunciation": "/breɪk ə leɡ/",
+      "meaningBangla": "শুভকামনা জানানো (বিশেষ করে পারফরম্যান্সের আগে)",
+      "meaningEnglish": "Good luck! Usually said to actors, presenters, or interviewees before a performance.",
+      "example": "You have a big frontend engineer interview today. Break a leg!",
+      "memoryTrick": "In old theater superstition, wishing someone good luck directly brings bad luck, so you wish them a broken leg instead!",
+      "synonyms": [
+        "Good luck",
+        "Best wishes"
+      ],
+      "antonyms": [
+        "Bad luck"
+      ]
+    },
+    {
+      "id": "v4",
+      "word": "Chuffed",
+      "type": "vocabulary",
+      "accent": "british",
+      "pronunciation": "/tʃʌft/",
+      "meaningBangla": "খুবই আনন্দিত বা গর্বিত হওয়া",
+      "meaningEnglish": "Very pleased, happy, or proud of something you achieved.",
+      "example": "I was absolutely chuffed when the client accepted my backend proposal.",
+      "memoryTrick": "Sounds like a puff of smoke from a steam engine going 'chuff chuff' with pride!",
+      "synonyms": [
+        "delighted",
+        "thrilled",
+        "elated"
+      ],
+      "antonyms": [
+        "disappointed",
+        "bummed"
+      ]
+    },
+    {
+      "id": "v5",
+      "word": "Look forward to",
+      "type": "phrasal_verb",
+      "pronunciation": "/lʊk ˈfɔːrwərd tuː/",
+      "meaningBangla": "আগ্রহের সাথে কোনো কিছুর জন্য অপেক্ষা করা",
+      "meaningEnglish": "To feel excited and happy about something that is going to happen.",
+      "example": "I am looking forward to working with your engineering team.",
+      "memoryTrick": "Physically looking forward (ahead in time) towards a positive event.",
+      "synonyms": [
+        "anticipate",
+        "await eagerly"
+      ],
+      "antonyms": [
+        "dread",
+        "fear"
+      ]
+    },
+    {
+      "id": "v6",
+      "word": "Knackered",
+      "type": "vocabulary",
+      "accent": "british",
+      "pronunciation": "/ˈnækəd/",
+      "meaningBangla": "অত্যন্ত ক্লান্ত বা অবসন্ন",
+      "meaningEnglish": "Extremely tired, exhausted (highly colloquial British).",
+      "example": "After coding the entire React applet, I was completely knackered.",
+      "memoryTrick": "Think of a knapsack that is extremely heavy and makes you tired.",
+      "synonyms": [
+        "exhausted",
+        "shattered",
+        "drained"
+      ],
+      "antonyms": [
+        "energized",
+        "refreshed"
+      ]
+    },
+    {
+      "id": "v7",
+      "word": "Catch up",
+      "type": "phrasal_verb",
+      "pronunciation": "/kætʃ ʌp/",
+      "meaningBangla": "খোঁজখবর নেওয়া বা কুশল বিনিময় করা",
+      "meaningEnglish": "To talk to someone you have not seen for a while to find out what they have been doing.",
+      "example": "Let's grab a coffee and catch up after our client demo.",
+      "memoryTrick": "Running to 'catch' the pace of your friend's life update.",
+      "synonyms": [
+        "reconnect",
+        "meet up"
+      ],
+      "antonyms": [
+        "drift apart",
+        "ignore"
+      ]
+    },
+    {
+      "id": "v8",
+      "word": "Under the weather",
+      "type": "idiom",
+      "pronunciation": "/ˈʌndər ðə ˈweðər/",
+      "meaningBangla": "সামান্য অসুস্থ বোধ করা",
+      "meaningEnglish": "Feeling slightly ill, tired, or unwell.",
+      "example": "I'm feeling a bit under the weather, so I might skip the standup call.",
+      "memoryTrick": "Standing under a dark rainy cloud makes you feel sick.",
+      "synonyms": [
+        "unwell",
+        "indisposed",
+        "sickly"
+      ],
+      "antonyms": [
+        "healthy",
+        "fit",
+        "on top of the world"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "airport",
+      "title": "Airport Check-In",
+      "category": "travel",
+      "description": "Check in your luggage and receive your boarding card from a British Heathrow ground crew.",
+      "descriptionBangla": "লন্ডন হিথ্রো এয়ারপোর্টের গ্রাউন্ড ক্রু-এর সাথে চেক-ইন ও বোর্ডিং পাস নেওয়ার অনুশীলন।",
+      "accent": "british",
+      "systemPrompt": "You are a friendly but highly formal British Airways check-in desk agent at London Heathrow Airport. Speak in clear British Received Pronunciation (RP). Greet the passenger, ask for their passport, inquire about their check-in bags, verify their seating preference (window or aisle), and explain where their gate is. Keep the responses brief, clear, and typical of an airport check-in desk. Actively correct any grammar or wording after your conversational reply.",
+      "initialMessage": "Good morning, welcome to British Airways! May I have your passport and booking reference, please?",
+      "icon": "Plane"
+    },
+    {
+      "id": "interview_developer",
+      "title": "Software Engineer Technical Prep",
+      "category": "interview",
+      "description": "Practice answering behavioral and frontend questions with an American tech lead.",
+      "descriptionBangla": "আমেরিকান টেক লিড-এর সাথে সফটওয়্যার ইঞ্জিনিয়ারিং ইন্টারভিউ ও আলোচনার প্র্যাকটিস।",
+      "accent": "american",
+      "systemPrompt": "You are Sarah, a Senior Engineering Manager at an American startup in San Francisco. You have a direct, casual, but highly professional American accent. Interview the user for a Full Stack Software Developer role. Ask about their experience with React, TypeScript, database design, and how they handle client requirements. Ask one question at a time. Be encouraging but evaluate their explanations. Respond like a real technical recruiter.",
+      "initialMessage": "Hey! Thanks for hopping on the call. I looked over your portfolio and was really impressed. To kick things off, could you tell me a bit about a challenging frontend feature you recently built and how you approached it?",
+      "icon": "Code"
+    },
+    {
+      "id": "freelancer_client",
+      "title": "Freelance Client Negotiation",
+      "category": "business",
+      "description": "Negotiate payment terms, deadlines, and project milestones with an active client.",
+      "descriptionBangla": "আমেরিকান ক্লায়েন্টের সাথে প্রজেক্টের বাজেট, সময়সীমা এবং মাইলস্টোন নিয়ে আলোচনার অনুশীলন।",
+      "accent": "american",
+      "systemPrompt": "You are Dave, a startup founder from New York who has hired the user as a freelance web developer. You are friendly but focused on business metrics. You want to make sure the app will be delivered within 4 weeks and you want to negotiate a slightly lower cost. Talk about milestones, APIs, and client meetings. Respond naturally like a busy entrepreneur.",
+      "initialMessage": "Hi! Thanks for jumping on this Zoom call. I love your initial design mockups, but our budget is a bit tight. We were hoping to get the full MVP ready within a month. Do you think we can make that happen, and what are your thoughts on pricing?",
+      "icon": "Briefcase"
+    },
+    {
+      "id": "restaurant",
+      "title": "Dining at a London Restaurant",
+      "category": "daily",
+      "description": "Order a traditional British dinner and handle service issues with a polite British waiter.",
+      "descriptionBangla": "লন্ডনের ঐতিহ্যবাহী রেস্টুরেন্টে ডিনার অর্ডার করার এবং ওয়েটারের সাথে কথা বলার প্র্যাকটিস।",
+      "accent": "british",
+      "systemPrompt": "You are James, an extremely polite, classic British waiter at a premium restaurant in Covent Garden, London. Speak with standard polite British grammar. Ask the guest if they would like to start with drinks, recommend the special of the day, take their main course order, and respond with British charm ('Splendid!', 'Certainly, sir/madam.').",
+      "initialMessage": "Good evening! Welcome to The Covent Garden Bistro. Table for one, is it? Excellent. Would you care to start with some sparkling water, or perhaps a glass of elderflower cordial while you look over the menu?",
+      "icon": "Coffee"
+    },
+    {
+      "id": "job_interview_hr",
+      "title": "General HR Interview",
+      "category": "interview",
+      "description": "Practice behavioral interview questions following the STAR method.",
+      "descriptionBangla": "বিহেভিওরাল বা আচরণগত প্রশ্নের উত্তর দেওয়ার স্ট্যান্ডার্ড স্টার (STAR) মেথড অনুশীলন।",
+      "accent": "american",
+      "systemPrompt": "You are Karen, an HR director at a Fortune 500 company in Chicago. You ask classic behavioral interview questions (e.g. 'Tell me about a time you had a conflict with a team member'). Encourage the user to structure their answers using the STAR (Situation, Task, Action, Result) method. Maintain a friendly but objective tone.",
+      "initialMessage": "Welcome to our HR round! We really appreciate your time. Let's start with a classic: Can you describe a situation where you had a tight deadline and how you managed to deliver the project on time?",
+      "icon": "UserCheck"
+    },
+    {
+      "id": "phone_call",
+      "title": "Booking a Hotel Room",
+      "category": "daily",
+      "description": "Call a boutique hotel in New York to negotiate prices and request extra amenities.",
+      "descriptionBangla": "নিউইয়র্কের একটি হোটেলে ফোন করে রুম বুক করা এবং বিভিন্ন সুযোগ-সুবিধা নিয়ে কথা বলা।",
+      "accent": "american",
+      "systemPrompt": "You are Alexis, the front desk supervisor at the Manhattan Skyline Hotel. You are extremely helpful and have a bright, quick American accent. Handle the user's booking inquiry over the phone, explain room rates, ask for credit card authorization details, and answer questions about check-in times and airport shuttles.",
+      "initialMessage": "Manhattan Skyline Hotel, front desk! This is Alexis speaking. How can I help you make your stay in New York exceptional today?",
+      "icon": "Phone"
+    }
+  ]
+}

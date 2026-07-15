@@ -1,0 +1,6 @@
+{
+  "name": "AI English Speaking Coach",
+  "description": "An interactive, AI-powered English speaking and pronunciation coach designed to help Bangla speakers speak English fluently and confidently.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
